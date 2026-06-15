@@ -1,0 +1,136 @@
+.featured-section {
+    min-height: auto; 
+    background-color: #F0EAE3;
+    padding: 4rem 0 0rem 0;
+    text-align: center;
+    color: #392F27;
+    box-sizing: border-box;
+    
+}
+
+.featured-content-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px; 
+    transform: scale(0.8); 
+    transform-origin: top center; 
+}
+
+.featured-header {
+    width: 100%; 
+    margin-top: 3rem;
+}
+
+.featured-header h2 {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 3.2rem;
+    letter-spacing: 2px;
+    color: #392F27;
+    margin-bottom: 0.5rem;
+}
+
+.featured-header p {
+    font-family: "Inter", sans-serif;
+    color: #5A5A5A;
+    margin-bottom: 2.8rem;
+    font-size: 1rem;
+}
+
+.featured-grid {
+    padding: 0;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+
+.fproduct-card {
+    background-color: #FFFFF6;
+    border-radius: 0px;
+    padding: 1.5rem 1.2rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(57, 47, 39, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    justify-content: space-between;
+    min-height: 320px;
+    height: 100%; 
+    margin-bottom: 1.5rem;
+    box-sizing: border-box;
+}
+
+
+.fproduct-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(57, 47, 39, 0.15);
+}
+
+.product-image-container {
+    width: 140px;
+    height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1rem;
+}
+
+.product-image {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0px 10px 25px rgba(0, 0, 0, 0.25));
+}
+
+.featured-name {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 1.7rem;
+    color: #392F27;
+    margin-bottom: 0.3rem;
+    text-align: center;
+}
+
+.product-tagline {
+    font-family: "Inter", sans-serif;
+    font-size: 0.9rem;
+    color: #5A5A5A;
+    margin-bottom: 1.4rem;
+    text-align: center;
+}
+
+.shop-button {
+    background-color: #392F27;
+    color: #FFFFF6;
+    border: none;
+    border-radius: 30px;
+    padding: 0.4rem 1.2rem; 
+    font-family: "Inter", sans-serif;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 0.9rem;
+}
+
+.shop-button:hover {
+    background-color: #5A453A;
+}
+
+
+@media (max-width: 992px) {
+    .featured-section {
+        padding: 3rem 0 6rem 0; 
+    }
+
+    .featured-header h2 {
+        font-size: 2.6rem;
+    }
+
+    .product-image-container {
+        width: 120px;
+        height: 120px;
+    }
+}
+
+@media (max-width: 600px) {
+    .featured-section {
+        padding: 3rem 0 6rem 0; 
+    }
+}

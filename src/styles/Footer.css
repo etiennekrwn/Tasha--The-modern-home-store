@@ -1,0 +1,229 @@
+.tasha-footer {
+  background-color: #3f3933; 
+  color: #B3AD9F; 
+  font-family: "Inter", sans-serif;
+  padding: 0; 
+  overflow: hidden; 
+}
+
+.tasha-footer-top-section {
+    padding: 3.5rem 5rem 2.5rem; 
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.tasha-footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 3rem;
+  max-width: 1400px; 
+  margin: 0 auto;
+}
+
+.tasha-footer-brand-newsletter {
+    flex-shrink: 0;
+    width: 280px; 
+}
+
+.tasha-footer-logo-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 2.2rem;
+  color: #FFF;
+  margin-bottom: 2.5rem;
+}
+
+.tasha-newsletter-form {
+    display: flex;
+    margin-bottom: 2rem;
+    border: none;
+    height: 40px;
+}
+
+.tasha-newsletter-input {
+    background-color: transparent;
+    border: 1px solid #B3AD9F; 
+    border-right: none; 
+    color: #B3AD9F;
+    padding: 0 0.8rem;
+    flex-grow: 1;
+    font-size: 0.9rem;
+    text-transform: lowercase;
+}
+.tasha-newsletter-input::placeholder {
+    color: #8c857b;
+}
+.tasha-newsletter-input:focus {
+    outline: none;
+}
+
+.tasha-newsletter-button {
+    background-color: #E5574E; 
+    color: #FFF;
+    border: 1px solid #E5574E; 
+    font-family: "Bebas Neue", sans-serif;
+    padding: 0 1rem;
+    cursor: pointer;
+    font-size: .8rem; 
+    font-weight: 600;
+    letter-spacing: .5px;
+    transition: background-color 0.3s;
+    text-transform: uppercase;
+    height: 40px;
+}
+.tasha-newsletter-button:hover {
+    background-color: #c9443c;
+    border-color: #c9443c;
+   
+}
+
+.tasha-footer-socials-container {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.tasha-social-box {
+    width: 40px;
+    height: 40px;
+    background-color: #B3AD9F;
+    color: #3f3933;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1rem;
+    transition: background-color 0.3s;
+}
+.tasha-social-box:hover {
+    background-color: #FFF;
+}
+
+.tasha-footer-column-group {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 1.5rem;
+    flex-grow: 1;
+    text-align: right; 
+}
+
+.tasha-footer-subtitle {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.1rem;
+  color: #FFF;
+  margin-bottom: 0.8rem;
+  letter-spacing: 1.5px;
+}
+
+.tasha-footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tasha-footer-links li {
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.tasha-footer-links a {
+  color: #B3AD9F;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.tasha-footer-links a:hover {
+  color: #FFF;
+}
+
+.tasha-original-contact-data, .tasha-hidden-link {
+    display: none;
+}
+
+.tasha-footer-bottom-section {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 1rem;
+}
+
+.tasha-huge-text {
+    font-family: "Bebas Neue", sans-serif;
+    font-size: clamp(100px, 20vw, 300px); 
+    color: #B3AD9F; 
+    opacity: 0.15;
+    margin: 0;
+    line-height: 1;
+    position: relative;
+    z-index: 0; 
+    pointer-events: none;
+    margin-top: -6rem; 
+    margin-bottom: -4rem; 
+}
+
+.tasha-footer-copyright {
+    text-align: center;
+    font-size: 0.8rem;
+    color: #8c857b;
+    padding-bottom: 1rem; 
+    z-index: 1;
+}
+.tasha-footer-copyright p {
+    margin: 0;
+}
+
+@media (max-width: 1200px) {
+    .tasha-footer-top-section {
+        padding: 3.5rem 3rem 2.5rem; 
+    }
+}
+
+@media (max-width: 900px) {
+    .tasha-footer-container {
+        flex-direction: column;
+        gap: 3rem;
+    }
+    
+    .tasha-footer-column-group {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem;
+        width: 100%;
+    }
+
+    .tasha-footer-brand-newsletter {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .tasha-footer-logo-title {
+        text-align: center;
+    }
+    
+    .tasha-newsletter-form {
+        max-width: 400px;
+        margin: 0 auto 2rem;
+    }
+    
+    .tasha-footer-socials-container {
+        justify-content: center;
+    }
+    
+    .tasha-footer-column-group {
+        text-align: left;
+    }
+}
+
+@media (max-width: 600px) {
+    .tasha-footer-top-section {
+        padding: 2.5rem 1rem 1.5rem;
+    }
+    
+    .tasha-footer-column-group {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .tasha-huge-text {
+        font-size: 100px;
+        margin-top: -4rem;
+        margin-bottom: -2rem;
+    }
+}

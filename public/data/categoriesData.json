@@ -1,0 +1,81 @@
+[
+  {
+    "id": "cookware",
+    "title": "COOKWARE",
+    "color": "#E5574E",
+    "icon": "FaFire",
+    "subProducts": [
+      { "name": "Cooking Pots", "image": "/assets/images/categories/cookware/cooking_pots.png" },
+      { "name": "Cooking Pans", "image": "/assets/images/categories/cookware/cooking_pans.png" },
+      { "name": "Frying Pans", "image": "/assets/images/categories/cookware/frying_pans.png" },
+      { "name": "Cookware Sets", "image": "/assets/images/categories/cookware/cookware_sets.png" },
+      { "name": "Handis", "image": "/assets/images/categories/cookware/handis.png" },
+      { "name": "Kadais", "image": "/assets/images/categories/cookware/kadais.png" },
+      { "name": "Grill Pans", "image": "/assets/images/categories/cookware/grill_pans.png" },
+      { "name": "Tawas", "image": "/assets/images/categories/cookware/tawas.png" },
+      { "name": "Steamers", "image": "/assets/images/categories/cookware/steamers.png" }
+    ]
+  },
+  {
+    "id": "refrigeration",
+    "title": "REFRIGERATION",
+    "color": "#A89E98",
+    "icon": "FaSnowflake",
+    "subProducts": [
+      { "name": "Freezers", "image": "/assets/images/categories/refrigeration/freezers.png" },
+      { "name": "Refrigerators", "image": "/assets/images/categories/refrigeration/refrigerators.png" }
+    ]
+  },
+  {
+    "id": "appliances",
+    "title": "APPLIANCES",
+    "color": "#E5574E",
+    "icon": "FaPlug",
+    "subProducts": [
+      { "name": "Blenders", "image": "/assets/images/categories/appliances/blenders.png" },
+      { "name": "Bread Makers", "image": "/assets/images/categories/appliances/bread_makers.png" },
+      { "name": "Coffee Makers", "image": "/assets/images/categories/appliances/coffee_makers.png" },
+      { "name": "Ice-Cream Makers", "image": "/assets/images/categories/appliances/ice_cream_makers.png" },
+      { "name": "Electric Kettles", "image": "/assets/images/categories/appliances/electric_kettles.png" },
+      { "name": "Food Choppers", "image": "/assets/images/categories/appliances/food_choppers.png" },
+      { "name": "Toasters", "image": "/assets/images/categories/appliances/toasters.png" }
+    ]
+  },
+  {
+    "id": "storage",
+    "title": "FOOD STORAGE",
+    "color": "#A89E98",
+    "icon": "FaArchive",
+    "subProducts": [
+      { "name": "Flasks", "image": "/assets/images/categories/storage/flasks.png" },
+      { "name": "Spice Jars", "image": "/assets/images/categories/storage/spice_jars.png" },
+      { "name": "Storage Bags", "image": "/assets/images/categories/storage/storage_bags.png" },
+      { "name": "Lunch Boxes", "image": "/assets/images/categories/storage/lunch_boxes.png" },
+      { "name": "Vacuum Bottles", "image": "/assets/images/categories/storage/vacuum_bottles.png" }
+    ]
+  },
+  {
+    "id": "knives",
+    "title": "KNIVES & TOOLS",
+    "color": "#E5574E",
+    "icon": "FaCut",
+    "subProducts": [
+      { "name": "Knives", "image": "/assets/images/categories/knives/knives.png" },
+      { "name": "Cutlery Sets", "image": "/assets/images/categories/knives/cutlery_sets.png" },
+      { "name": "Utensils", "image": "/assets/images/categories/knives/utensils.png" },
+      { "name": "Gadgets", "image": "/assets/images/categories/knives/gadgets.png" }
+    ]
+  },
+  {
+    "id": "laundry",
+    "title": "LAUNDRY & ACCESSORIES",
+    "color": "#A89E98",
+    "icon": "FaTshirt",
+    "subProducts": [
+      { "name": "Laundry Baskets", "image": "/assets/images/categories/laundry/laundry_baskets.png" },
+      { "name": "Ironing Boards", "image": "/assets/images/categories/laundry/ironing_boards.png" },
+      { "name": "Drying Racks", "image": "/assets/images/categories/laundry/drying_racks.png" },
+      { "name": "Cleaning Cloths", "image": "/assets/images/categories/laundry/cleaning_cloths.png" }
+    ]
+  }
+]

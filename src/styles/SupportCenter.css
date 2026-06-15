@@ -1,0 +1,174 @@
+.tasha-support-section {
+  background-color: #F0EAE3; 
+  color: #372F29; 
+  padding: 6rem 2rem; 
+}
+
+.tasha-support-wrapper {
+  max-width: 1400px;
+  width: 90%;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.tasha-support-header {
+  padding-bottom: .5rem; 
+  border-bottom: 1px solid #DED8C5;
+  margin-bottom: 1.5rem; 
+}
+
+.tasha-support-headline {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: clamp(2.8rem, 5vw, 4rem); 
+  margin-bottom: 0.5rem;
+  color: #372F29;
+}
+
+.tasha-support-subtext {
+  font-family: "Inter", sans-serif;
+  color: #201812; 
+  font-size: 1.1rem;
+  max-width: 750px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.tasha-support-grid {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  position: relative;
+}
+
+.tasha-support-grid::before,
+.tasha-support-grid::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background-color: #DED8C5;
+  z-index: 1; 
+}
+
+.tasha-support-grid::before {
+  left: 33.33%; 
+}
+
+.tasha-support-grid::after {
+  left: 66.66%; 
+}
+
+.tasha-support-col {
+  flex: 1;
+  max-width: 25%; 
+  z-index: 2; 
+}
+
+
+.tasha-support-card {
+  background-color: #FFFef9; 
+  border-radius: 6px;
+  padding: 2.5rem 1.5rem; 
+  box-shadow: 0 4px 15px rgba(55, 47, 41, 0.05); 
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center; 
+  height: 100%;
+  min-height: 200px; 
+  border: 1px solid transparent; 
+}
+
+.tasha-support-card:hover {
+  transform: translateY(-5px); 
+  box-shadow: 0 12px 25px rgba(55, 47, 41, 0.1);
+  border-color: #392F27; 
+}
+
+
+.tasha-support-icon-box {
+  font-size: 2.5rem; 
+  color: #E5574E; 
+  margin-bottom: 0.8rem; 
+  background-color: rgba(229, 87, 78, 0.1); 
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tasha-support-card-title {
+  font-family: "Bebas Neue", sans-serif;
+  color: #372F29;
+  font-size: 1rem;
+  margin-bottom: 0; 
+  line-height: 1.2;
+  text-align: center;
+}
+
+@media (max-width: 1200px) {
+  .tasha-support-grid::before,
+  .tasha-support-grid::after {
+    display: none;
+  }
+}
+
+@media (max-width: 992px) {
+  .tasha-support-grid {
+    flex-wrap: wrap; 
+    gap: 2rem 1.5rem; 
+  }
+
+  .tasha-support-col {
+    max-width: 48%; 
+  }
+  
+  .tasha-support-card {
+    min-height: 180px; 
+  }
+}
+
+@media (max-width: 600px) {
+  .tasha-support-grid {
+    flex-direction: column; 
+    gap: 1.5rem;
+  }
+  
+  .tasha-support-col {
+    max-width: 100%;
+  }
+
+  .tasha-support-card {
+    min-height: auto; 
+    padding: 1.5rem;
+  }
+}
+
+.tasha-support-card.clickable {
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.tasha-support-card.clickable:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 28px rgba(55, 47, 41, 0.15);
+  border-color: #E5574E;
+}
+
+.tasha-support-note {
+  font-family: "Inter", sans-serif;
+  font-size: 0.7rem;
+  color: #E5574E; 
+  margin-top: 0.3rem;
+  letter-spacing: 0.3px;
+  opacity: 0.95;
+}
+
+.tasha-support-card.clickable:hover .tasha-support-note {
+  color: #E5574E;
+  transition: color 0.3s ease;
+}

@@ -1,0 +1,198 @@
+
+.tasha-store-section {
+  background-color: #f8f4ee; 
+  color: #372F29; 
+  padding: 3.5rem 1.5rem; 
+}
+
+.tasha-store-wrapper {
+  max-width: 1100px;
+  width: 90%;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.tasha-store-header {
+  margin-bottom: 2rem;
+}
+
+.tasha-store-headline {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: clamp(2rem, 4vw, 2.8rem); 
+  color: #372F29;
+  margin-bottom: 0.3rem;
+  margin-top: 0.3rem;
+}
+
+.tasha-store-subtext {
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  color: #201812;
+  line-height: 1.5;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+
+.tasha-store-content-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  text-align: left;
+}
+
+@media (min-width: 992px) {
+  .tasha-store-content-layout {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 2rem;
+  }
+}
+
+
+.tasha-store-list {
+  background-color: #FFFef9;
+  border: 1px solid #E5574E1A;
+  border-radius: 6px;
+  overflow: hidden;
+  flex: 1;
+  box-shadow: 0 3px 10px rgba(55, 47, 41, 0.05);
+}
+
+@media (min-width: 992px) {
+  .tasha-store-list {
+    min-width: 300px;
+    max-width: 38%;
+  }
+}
+
+.tasha-store-item {
+  padding: 1rem 1.2rem;
+  border-bottom: 1px solid #F0EAE3;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.tasha-store-item:last-child {
+  border-bottom: none;
+}
+
+.tasha-store-item:hover {
+  background-color: #F0EAE370;
+}
+
+.tasha-store-item.active {
+  background-color: #F0EAE3;
+  border-left: 4px solid #E5574E;
+  padding-left: 1rem;
+}
+
+.tasha-store-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tasha-store-city {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.4rem;
+  color: #372F29;
+  margin: 0;
+}
+
+.tasha-store-icon {
+  font-size: 0.9rem;
+  color: #E5574E;
+}
+
+
+.tasha-store-details {
+  padding-top: 0.6rem;
+  font-family: "Inter", sans-serif;
+  color: #201812;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.tasha-store-address {
+  margin-bottom: 0.4rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.tasha-store-contact {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: #E5574E;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.tasha-store-detail-icon {
+  font-size: 0.8rem;
+  color: #E5574E;
+}
+
+
+.tasha-store-map-container {
+  flex: 2;
+  min-height: 350px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgba(55, 47, 41, 0.1);
+}
+
+.tasha-map-inner {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.tasha-map-inner iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+.tasha-map-city-title {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 1.2rem;
+  color: #372F29;
+  background-color: #FFFef9;
+  padding: 0.4rem 0.8rem;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 10;
+  border-radius: 4px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+
+@media (max-width: 991px) {
+  .tasha-store-section {
+    padding: 3rem 1rem;
+  }
+
+  .tasha-store-item.active {
+    border-left: none;
+    border-top: 3px solid #E5574E;
+    padding: 1rem 1.2rem;
+  }
+
+  .tasha-store-map-container {
+    min-height: 280px;
+  }
+
+  .tasha-map-city-title {
+    font-size: 1rem;
+  }
+}
